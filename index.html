@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Yinjun Li — Computer Engineering undergraduate at the University of Minnesota.">
+<title>Yinjun Li | Academic Homepage</title>
+<style>
+:root{color-scheme:light;--bg:#faf9f7;--surface:#fff;--ink:#252326;--muted:#6c6670;--line:#e8e3de;--accent:#7a263a;--soft:#f2e7ea;--max:1056px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65;font-size:15.5px}a{color:var(--accent);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}button{font:inherit}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;max-width:var(--max);padding:15px 28px;margin:auto;gap:24px}
+.brand{color:var(--ink);text-decoration:none;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:19px;white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.nav-links a{font-size:13px;color:var(--muted);text-decoration:none;font-weight:600}.nav-links a:hover{color:var(--accent)}
+.theme{border:1px solid var(--line);color:var(--muted);background:var(--surface);border-radius:8px;width:32px;height:32px;cursor:pointer;font-size:15px}
+.layout{max-width:var(--max);margin:auto;display:grid;grid-template-columns:246px 1fr;gap:66px;padding:65px 28px 80px}
+aside{align-self:start;position:sticky;top:104px}
+.monogram{width:118px;height:118px;display:grid;place-items:center;background:var(--soft);color:var(--accent);border-radius:50%;font-family:Georgia,"Times New Roman",serif;font-size:36px;letter-spacing:-.05em;border:1px solid var(--line)}
+.name{font-family:Georgia,"Times New Roman",serif;font-size:30px;letter-spacing:-.035em;line-height:1.12;margin:23px 0 7px}
+.role{font-weight:600;font-size:14px;line-height:1.5;margin:0 0 7px}.university{font-size:14px;margin:0;color:var(--muted)}
+.side-label{font-size:11px;text-transform:uppercase;letter-spacing:.11em;font-weight:700;color:var(--muted);margin-top:29px;margin-bottom:10px}
+.side-links{display:grid;gap:10px}.side-links a{display:inline-flex;align-items:center;gap:9px;width:max-content;text-decoration:none;color:var(--ink);font-size:14px}.side-links a::before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent)}.side-links a:hover{color:var(--accent)}
+main{min-width:0}section{scroll-margin-top:90px}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.23;color:var(--ink)}h1{font-size:clamp(44px,5.8vw,63px);letter-spacing:-.055em;margin:0 0 21px;font-weight:500}h2{font-size:28px;letter-spacing:-.035em;margin:0 0 20px;font-weight:500}h3{font-size:19px;letter-spacing:-.015em;margin:0 0 6px}
+.eyebrow{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:.10em;text-transform:uppercase;margin:0 0 12px}
+.intro{font-size:18px;line-height:1.75;max-width:690px;margin:0 0 18px;color:var(--ink)}.intro strong{font-weight:650}
+.subintro{color:var(--muted);margin:0}
+.rule{height:1px;background:var(--line);margin:36px 0 31px}
+.interest-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.interest{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:19px 19px 18px}.interest h3{font-family:inherit;font-size:15px;line-height:1.35;margin-bottom:7px}.interest p{font-size:13.5px;line-height:1.65;color:var(--muted);margin:0}
+.school-row{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}.school-row h3{margin-bottom:3px}.school-row p{margin:0;color:var(--muted);font-size:14px}.status{font-size:12px;color:var(--accent);background:var(--soft);border-radius:4px;padding:4px 9px;white-space:nowrap}
+.coursework{margin:19px 0 0;color:var(--muted);font-size:14px;line-height:1.8}.coursework strong{color:var(--ink)}
+.project{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}.project p{margin:3px 0 0;color:var(--muted);max-width:630px}.project-tag{font-size:12px;color:var(--muted);white-space:nowrap}
+.footer{border-top:1px solid var(--line);margin:0 auto;max-width:var(--max);padding:21px 28px 29px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;gap:14px}
+[data-theme=dark]{color-scheme:dark;--bg:#19181b;--surface:#211f23;--ink:#f3efed;--muted:#aaa4ab;--line:#373238;--accent:#e5a8b8;--soft:#3b2831}
+@media (max-width:760px){.nav{padding:13px 20px;gap:12px}.nav-links{gap:13px}.layout{display:block;padding:36px 20px 56px}aside{position:static;display:grid;grid-template-columns:78px 1fr;column-gap:17px;align-items:center;padding-bottom:30px;border-bottom:1px solid var(--line);margin-bottom:34px}.monogram{width:78px;height:78px;font-size:26px;grid-row:1/4;align-self:start}.name{font-size:29px;margin:0}.role,.university{grid-column:2}.side-label,.side-links{display:none}.interest-grid{gap:11px}.rule{margin:32px 0 29px}.footer{padding:20px;flex-wrap:wrap}.brand{font-size:17px}.nav-links a{font-size:12px}}
+@media (max-width:400px){.nav{align-items:start}.nav-links{gap:11px;justify-content:flex-end}.nav-links a{font-size:11px}.interest-grid{grid-template-columns:1fr}.project{grid-template-columns:1fr}.project-tag{margin-top:-6px}h1{font-size:46px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav class="nav" aria-label="Main navigation">
+<a class="brand" href="#about">Yinjun Li</a>
+<div class="nav-links">
+<a href="#about">About</a><a href="#research">Research</a><a href="#education">Education</a><a href="#projects">Projects</a>
+<button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Switch appearance">◐</button>
+</div>
+</nav>
+</header>
+<div class="layout">
+<aside aria-label="Profile">
+<div class="monogram" aria-hidden="true">YL</div>
+<p class="name">Yinjun Li</p>
+<p class="role">Computer Engineering<br>Undergraduate</p>
+<p class="university">University of Minnesota<br>Twin Cities</p>
+<p class="side-label">Explore</p>
+<div class="side-links">
+<a href="#research">Research interests</a>
+<a href="#education">Education</a>
+<a href="#projects">Selected projects</a>
+</div>
+<!-- Add only your verified public academic email, GitHub, and scholar profile here. -->
+</aside>
+<main>
+<section id="about">
+<p class="eyebrow">About me</p>
+<h1>Yinjun Li</h1>
+<p class="intro">I am an undergraduate student in <strong>Computer Engineering</strong> at the University of Minnesota, Twin Cities. I am interested in the intersection of <strong>machine learning systems</strong> and <strong>digital hardware</strong>.</p>
+<p class="subintro">My interests include efficient model inference, hardware–software co-design, and computer architecture. I am currently building a foundation in deep learning and digital systems, with the goal of pursuing research in these areas.</p>
+</section>
+<div class="rule"></div>
+<section id="research">
+<h2>Research interests</h2>
+<div class="interest-grid">
+<article class="interest"><h3>Machine Learning Systems</h3><p>Efficient training and inference, memory behavior, and system-level optimization.</p></article>
+<article class="interest"><h3>Efficient Generative Models</h3><p>Transformer and diffusion-model inference, parallelism, and computational efficiency.</p></article>
+<article class="interest"><h3>Computer Architecture</h3><p>Hardware acceleration, memory hierarchies, and architecture-aware computing.</p></article>
+<article class="interest"><h3>Digital Hardware</h3><p>RTL design, FPGA development, and hardware–software co-design.</p></article>
+</div>
+</section>
+<div class="rule"></div>
+<section id="education">
+<h2>Education</h2>
+<div class="school-row">
+<div><h3>University of Minnesota, Twin Cities</h3><p>Bachelor of Computer Engineering</p></div>
+<span class="status">In progress</span>
+</div>
+<p class="coursework"><strong>Selected coursework:</strong> Data Structures, Circuits, Multivariable Calculus, Differential Equations, and Linear Algebra.</p>
+</section>
+<div class="rule"></div>
+<section id="projects">
+<h2>Selected projects</h2>
+<article class="project">
+<div><h3>K-D Tree and Nearest-Neighbor Search</h3><p>Implemented and explored k-d tree operations for spatial data, including insertion, lookup, nearest-neighbor, and k-nearest-neighbor search, as part of a data structures project.</p></div>
+<span class="project-tag">Course project</span>
+</article>
+<!-- Add verified independent projects or research experience here. Add a Publications section once you have a paper to list. -->
+</section>
+</main>
+</div>
+<footer class="footer"><span>© <span id="year">2026</span> Yinjun Li</span><a href="#about">Back to top ↑</a></footer>
+<script>
+const root=document.documentElement; const btn=document.getElementById("theme");
+function setTheme(t){root.dataset.theme=t;btn.setAttribute("aria-label",t==="dark"?"Switch to light mode":"Switch to dark mode");}
+let saved;try{saved=localStorage.getItem("homepage-theme")}catch(e){}
+setTheme(saved==="dark"||saved==="light"?saved:(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"));
+btn.addEventListener("click",()=>{const t=root.dataset.theme==="dark"?"light":"dark";setTheme(t);try{localStorage.setItem("homepage-theme",t)}catch(e){}});
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body></html>
